@@ -196,10 +196,6 @@ If you encounter any issues:
 - [ ] Mobile app version
 - [ ] API endpoints for external integration
 
-## 📞 Contact
-
-For questions or support, please open an issue in the repository.
-
 ---
 
-**Built with ❤️ for the legal tech community** 
+**Built with ❤️** 
